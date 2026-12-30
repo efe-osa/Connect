@@ -1112,369 +1112,393 @@
   version "8.57.1"
   resolved "https://registry.yarnpkg.com/@eslint/js/-/js-8.57.1.tgz#de633db3ec2ef6a3c89e2f19038063e8a122e2c2"
 
-"@firebase/ai@2.11.1":
-  version "2.11.1"
-  resolved "https://registry.yarnpkg.com/@firebase/ai/-/ai-2.11.1.tgz#a78c8d8a8acc5261fb2e0fa0216209b43a57c6dc"
+"@firebase/ai@3.2.0":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@firebase/ai/-/ai-3.2.0.tgz#5a8cd8609688de3e6d79c6bcb09d8b2072267392"
   dependencies:
-    "@firebase/app-check-interop-types" "0.3.3"
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/app-check-interop-types" "0.3.6"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/analytics-compat@0.2.27":
-  version "0.2.27"
-  resolved "https://registry.yarnpkg.com/@firebase/analytics-compat/-/analytics-compat-0.2.27.tgz#58ef74a91930267923577f07ca371182d9f7ce2e"
+"@firebase/analytics-compat@0.2.33":
+  version "0.2.33"
+  resolved "https://registry.yarnpkg.com/@firebase/analytics-compat/-/analytics-compat-0.2.33.tgz#add32648a0fe666973861b643b5a237a29493201"
   dependencies:
-    "@firebase/analytics" "0.10.21"
-    "@firebase/analytics-types" "0.8.3"
-    "@firebase/component" "0.7.2"
-    "@firebase/util" "1.15.0"
+    "@firebase/analytics" "0.10.27"
+    "@firebase/analytics-types" "0.8.5"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/analytics-types@0.8.3":
-  version "0.8.3"
-  resolved "https://registry.yarnpkg.com/@firebase/analytics-types/-/analytics-types-0.8.3.tgz#d08cd39a6209693ca2039ba7a81570dfa6c1518f"
+"@firebase/analytics-types@0.8.5":
+  version "0.8.5"
+  resolved "https://registry.yarnpkg.com/@firebase/analytics-types/-/analytics-types-0.8.5.tgz#52717f737bc42323868176d5d5908cff3a9f1222"
 
-"@firebase/analytics@0.10.21":
-  version "0.10.21"
-  resolved "https://registry.yarnpkg.com/@firebase/analytics/-/analytics-0.10.21.tgz#109d95d287acefe3d8276835291dbbcf4688c18c"
+"@firebase/analytics@0.10.27":
+  version "0.10.27"
+  resolved "https://registry.yarnpkg.com/@firebase/analytics/-/analytics-0.10.27.tgz#a7c49ccd3573f4ea9d0139b17e54b07733c593ba"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/installations" "0.6.21"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-check-compat@0.4.2":
-  version "0.4.2"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check-compat/-/app-check-compat-0.4.2.tgz#c0b3808ebe9a366d3b2cba295eb7a1587de66314"
+"@firebase/app-check-compat@0.5.0":
+  version "0.5.0"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check-compat/-/app-check-compat-0.5.0.tgz#fbfe0343baf520c3091d8c913d47eff3248d5d94"
   dependencies:
-    "@firebase/app-check" "0.11.2"
-    "@firebase/app-check-types" "0.5.3"
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/app-check" "0.14.0"
+    "@firebase/app-check-types" "0.6.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-check-interop-types@0.3.3":
-  version "0.3.3"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check-interop-types/-/app-check-interop-types-0.3.3.tgz#ed9c4a4f48d1395ef378f007476db3940aa5351a"
+"@firebase/app-check-interop-types@0.3.6":
+  version "0.3.6"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check-interop-types/-/app-check-interop-types-0.3.6.tgz#290afe20ae0c31c037ece21dcb3e79701a3d46aa"
 
-"@firebase/app-check-types@0.5.3":
-  version "0.5.3"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check-types/-/app-check-types-0.5.3.tgz#38ba954acf4bffe451581a32fffa20337f11d8e5"
+"@firebase/app-check-types@0.6.0":
+  version "0.6.0"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check-types/-/app-check-types-0.6.0.tgz#84a126240bd309e31f606a6605472c68d7f2bfaf"
 
-"@firebase/app-check@0.11.2":
-  version "0.11.2"
-  resolved "https://registry.yarnpkg.com/@firebase/app-check/-/app-check-0.11.2.tgz#c7f771c5222d77a810978081e7b493d3f5e8968f"
+"@firebase/app-check@0.14.0":
+  version "0.14.0"
+  resolved "https://registry.yarnpkg.com/@firebase/app-check/-/app-check-0.14.0.tgz#61ba546b323e81c2652db3367e9963f9c11fe879"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-compat@0.5.11":
-  version "0.5.11"
-  resolved "https://registry.yarnpkg.com/@firebase/app-compat/-/app-compat-0.5.11.tgz#4cb54f447cb03446465a05d00a71509b5f2ec620"
+"@firebase/app-compat@0.5.24":
+  version "0.5.24"
+  resolved "https://registry.yarnpkg.com/@firebase/app-compat/-/app-compat-0.5.24.tgz#bef384ea1ac870a0a414040593c6f43d24b0c8d2"
   dependencies:
-    "@firebase/app" "0.14.11"
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/app" "0.16.8"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/app-types@0.9.4":
-  version "0.9.4"
-  resolved "https://registry.yarnpkg.com/@firebase/app-types/-/app-types-0.9.4.tgz#e85864332b591db95a10620668405bef6906947b"
+"@firebase/app-types@0.9.6":
+  version "0.9.6"
+  resolved "https://registry.yarnpkg.com/@firebase/app-types/-/app-types-0.9.6.tgz#22fd1a59bd2c2888ffb569139132f14b4f1bfe50"
   dependencies:
-    "@firebase/logger" "0.5.0"
+    "@firebase/logger" "0.5.2"
 
-"@firebase/app@0.14.11":
-  version "0.14.11"
-  resolved "https://registry.yarnpkg.com/@firebase/app/-/app-0.14.11.tgz#150f5f98299c24569fab8fbbffb7295075f526d7"
+"@firebase/app@0.16.8":
+  version "0.16.8"
+  resolved "https://registry.yarnpkg.com/@firebase/app/-/app-0.16.8.tgz#1621b7e45f46958225a55c6a6a13dccaa32a7a93"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     idb "7.1.1"
     tslib "^2.1.0"
 
-"@firebase/auth-compat@0.6.5":
-  version "0.6.5"
-  resolved "https://registry.yarnpkg.com/@firebase/auth-compat/-/auth-compat-0.6.5.tgz#d12d27a4c2230d3ee32ef5c200ebd3b9108528ca"
+"@firebase/auth-compat@0.6.18":
+  version "0.6.18"
+  resolved "https://registry.yarnpkg.com/@firebase/auth-compat/-/auth-compat-0.6.18.tgz#808970ecf8a178b949386424b2ec9acba5da369d"
   dependencies:
-    "@firebase/auth" "1.13.0"
-    "@firebase/auth-types" "0.13.0"
-    "@firebase/component" "0.7.2"
-    "@firebase/util" "1.15.0"
+    "@firebase/auth" "1.13.13"
+    "@firebase/auth-types" "0.13.2"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/auth-interop-types@0.2.4":
-  version "0.2.4"
-  resolved "https://registry.yarnpkg.com/@firebase/auth-interop-types/-/auth-interop-types-0.2.4.tgz#176a08686b0685596ff03d7879b7e4115af53de0"
+"@firebase/auth-interop-types@0.2.6":
+  version "0.2.6"
+  resolved "https://registry.yarnpkg.com/@firebase/auth-interop-types/-/auth-interop-types-0.2.6.tgz#6754d1ee8f1c5976d37849ff09d9e0b681dabb08"
 
-"@firebase/auth-types@0.13.0":
-  version "0.13.0"
-  resolved "https://registry.yarnpkg.com/@firebase/auth-types/-/auth-types-0.13.0.tgz#ae6e0015e3bd4bfe18edd0942b48a0a118a098d9"
+"@firebase/auth-types@0.13.2":
+  version "0.13.2"
+  resolved "https://registry.yarnpkg.com/@firebase/auth-types/-/auth-types-0.13.2.tgz#9dbf431cf1dd0302da36592e8c744b878101ad02"
 
-"@firebase/auth@1.13.0":
-  version "1.13.0"
-  resolved "https://registry.yarnpkg.com/@firebase/auth/-/auth-1.13.0.tgz#da83853b465c1ab4b638e542d78df6b3c4855a15"
+"@firebase/auth@1.13.13":
+  version "1.13.13"
+  resolved "https://registry.yarnpkg.com/@firebase/auth/-/auth-1.13.13.tgz#62b6e963ed46796d205811f03a551580f1887386"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/component@0.7.2":
-  version "0.7.2"
-  resolved "https://registry.yarnpkg.com/@firebase/component/-/component-0.7.2.tgz#82a87848ad389d6037019745c973e4f2779a6983"
+"@firebase/component@0.7.6":
+  version "0.7.6"
+  resolved "https://registry.yarnpkg.com/@firebase/component/-/component-0.7.6.tgz#755863f39390518bda49cb85e40cbdff272e6d8d"
   dependencies:
-    "@firebase/util" "1.15.0"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/data-connect@0.6.0":
-  version "0.6.0"
-  resolved "https://registry.yarnpkg.com/@firebase/data-connect/-/data-connect-0.6.0.tgz#c4581d13685eccac724895b8c7292df4a24cd334"
+"@firebase/crashlytics@0.2.1":
+  version "0.2.1"
+  resolved "https://registry.yarnpkg.com/@firebase/crashlytics/-/crashlytics-0.2.1.tgz#c33764359a68f60911ee653d6d466e21c4fe0b7b"
   dependencies:
-    "@firebase/auth-interop-types" "0.2.4"
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/util" "1.15.4"
+    "@opentelemetry/api" "^1.10.0"
+    "@opentelemetry/browser-api" "^0.1.0"
+    "@opentelemetry/browser-instrumentation" "^0.11.0"
+    "@opentelemetry/core" "^3.1.1"
+    "@opentelemetry/instrumentation" "^0.301.2"
+    "@opentelemetry/instrumentation-document-load" "^0.70.0"
+    "@opentelemetry/instrumentation-fetch" "^0.301.2"
+    "@opentelemetry/instrumentation-xml-http-request" "^0.301.2"
+    "@opentelemetry/otlp-exporter-base" "^0.301.2"
+    "@opentelemetry/otlp-transformer" "^0.301.2"
+    "@opentelemetry/resources" "^3.1.1"
+    "@opentelemetry/sdk-logs" "^3.1.1"
+    "@opentelemetry/sdk-trace" "^3.1.1"
+    "@opentelemetry/semantic-conventions" "^1.45.0"
     tslib "^2.1.0"
 
-"@firebase/database-compat@2.1.3":
-  version "2.1.3"
-  resolved "https://registry.yarnpkg.com/@firebase/database-compat/-/database-compat-2.1.3.tgz#19a512209afbba9710d7febc52cd875e1b239e3c"
+"@firebase/data-connect@0.7.5":
+  version "0.7.5"
+  resolved "https://registry.yarnpkg.com/@firebase/data-connect/-/data-connect-0.7.5.tgz#a3b3e6420cb524a5f686313aeb440c8495d82976"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/database" "1.1.2"
-    "@firebase/database-types" "1.0.19"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/auth-interop-types" "0.2.6"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/database-types@1.0.19":
-  version "1.0.19"
-  resolved "https://registry.yarnpkg.com/@firebase/database-types/-/database-types-1.0.19.tgz#0e59454ea764aa2617fb2a8ea94104c4cb1605ac"
+"@firebase/database-compat@2.1.10":
+  version "2.1.10"
+  resolved "https://registry.yarnpkg.com/@firebase/database-compat/-/database-compat-2.1.10.tgz#d6c7fe5e65f75f47f244ac904821fca84ac9be86"
   dependencies:
-    "@firebase/app-types" "0.9.4"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/database" "1.1.8"
+    "@firebase/database-types" "1.0.23"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
+    tslib "^2.1.0"
 
-"@firebase/database@1.1.2":
-  version "1.1.2"
-  resolved "https://registry.yarnpkg.com/@firebase/database/-/database-1.1.2.tgz#cd99d7f205d7eee121e2c327bf89b42c3afa3776"
+"@firebase/database-types@1.0.23":
+  version "1.0.23"
+  resolved "https://registry.yarnpkg.com/@firebase/database-types/-/database-types-1.0.23.tgz#3022d42537e1aac50212b99deabc9ffc4186bdde"
   dependencies:
-    "@firebase/app-check-interop-types" "0.3.3"
-    "@firebase/auth-interop-types" "0.2.4"
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/app-types" "0.9.6"
+    "@firebase/util" "1.15.4"
+
+"@firebase/database@1.1.8":
+  version "1.1.8"
+  resolved "https://registry.yarnpkg.com/@firebase/database/-/database-1.1.8.tgz#4ccb8707c14f504a9db072402475cf530a90cf06"
+  dependencies:
+    "@firebase/app-check-interop-types" "0.3.6"
+    "@firebase/auth-interop-types" "0.2.6"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     faye-websocket "0.11.4"
     tslib "^2.1.0"
 
-"@firebase/firestore-compat@0.4.8":
-  version "0.4.8"
-  resolved "https://registry.yarnpkg.com/@firebase/firestore-compat/-/firestore-compat-0.4.8.tgz#00651c9d01f940d9906b34ae2cc4229527f4b7f8"
+"@firebase/firestore-compat@0.4.19":
+  version "0.4.19"
+  resolved "https://registry.yarnpkg.com/@firebase/firestore-compat/-/firestore-compat-0.4.19.tgz#7dfcf12f9e4a8555a531380c1fce3ecac37c9bb2"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/firestore" "4.14.0"
-    "@firebase/firestore-types" "3.0.3"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/firestore" "4.21.0"
+    "@firebase/firestore-types" "3.0.5"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/firestore-types@3.0.3":
-  version "3.0.3"
-  resolved "https://registry.yarnpkg.com/@firebase/firestore-types/-/firestore-types-3.0.3.tgz#7d0c3dd8850c0193d8f5ee0cc8f11961407742c1"
+"@firebase/firestore-types@3.0.5":
+  version "3.0.5"
+  resolved "https://registry.yarnpkg.com/@firebase/firestore-types/-/firestore-types-3.0.5.tgz#bcec2047e246e31f6af475feb7e1cda6f413416b"
 
-"@firebase/firestore@4.14.0":
-  version "4.14.0"
-  resolved "https://registry.yarnpkg.com/@firebase/firestore/-/firestore-4.14.0.tgz#a17801fe2e8a0095fc655d38cd791c4a48058cb4"
+"@firebase/firestore@4.21.0":
+  version "4.21.0"
+  resolved "https://registry.yarnpkg.com/@firebase/firestore/-/firestore-4.21.0.tgz#2b3e57e1f67f07dbc8e8537ed5018e18c7d38103"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
-    "@firebase/webchannel-wrapper" "1.0.5"
-    "@grpc/grpc-js" "~1.9.0"
-    "@grpc/proto-loader" "^0.7.8"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
+    "@firebase/webchannel-wrapper" "1.0.7"
+    "@grpc/grpc-js" "~1.14.7"
+    "@grpc/proto-loader" "^0.8.0"
+    re2js "^2.8.3"
     tslib "^2.1.0"
 
-"@firebase/functions-compat@0.4.3":
-  version "0.4.3"
-  resolved "https://registry.yarnpkg.com/@firebase/functions-compat/-/functions-compat-0.4.3.tgz#bb7e5b8330143db594466c1140267799cf41680d"
+"@firebase/functions-compat@0.5.1":
+  version "0.5.1"
+  resolved "https://registry.yarnpkg.com/@firebase/functions-compat/-/functions-compat-0.5.1.tgz#1ed2e4bda74f4a11f03ad14dc55792358562e0fd"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/functions" "0.13.3"
-    "@firebase/functions-types" "0.6.3"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/functions" "0.15.0"
+    "@firebase/functions-types" "0.6.5"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/functions-types@0.6.3":
-  version "0.6.3"
-  resolved "https://registry.yarnpkg.com/@firebase/functions-types/-/functions-types-0.6.3.tgz#f5faf770248b13f45d256f614230da6a11bfb654"
+"@firebase/functions-types@0.6.5":
+  version "0.6.5"
+  resolved "https://registry.yarnpkg.com/@firebase/functions-types/-/functions-types-0.6.5.tgz#bfbc7e385ec448465043e8d748d971a3be0b3e1d"
 
-"@firebase/functions@0.13.3":
-  version "0.13.3"
-  resolved "https://registry.yarnpkg.com/@firebase/functions/-/functions-0.13.3.tgz#e923cb6f6763531cbe909253155920abb4105f04"
+"@firebase/functions@0.15.0":
+  version "0.15.0"
+  resolved "https://registry.yarnpkg.com/@firebase/functions/-/functions-0.15.0.tgz#418a74a676f601bae10d0ce7d95fcda90216a57e"
   dependencies:
-    "@firebase/app-check-interop-types" "0.3.3"
-    "@firebase/auth-interop-types" "0.2.4"
-    "@firebase/component" "0.7.2"
-    "@firebase/messaging-interop-types" "0.2.3"
-    "@firebase/util" "1.15.0"
+    "@firebase/app-check-interop-types" "0.3.6"
+    "@firebase/auth-interop-types" "0.2.6"
+    "@firebase/component" "0.7.6"
+    "@firebase/messaging-interop-types" "0.2.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/installations-compat@0.2.21":
-  version "0.2.21"
-  resolved "https://registry.yarnpkg.com/@firebase/installations-compat/-/installations-compat-0.2.21.tgz#c00e1e1b3957aff0957cff80a776109895328c54"
-  dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/installations" "0.6.21"
-    "@firebase/installations-types" "0.5.3"
-    "@firebase/util" "1.15.0"
-    tslib "^2.1.0"
-
-"@firebase/installations-types@0.5.3":
-  version "0.5.3"
-  resolved "https://registry.yarnpkg.com/@firebase/installations-types/-/installations-types-0.5.3.tgz#cac8a14dd49f09174da9df8ae453f9b359c3ef2f"
-
-"@firebase/installations@0.6.21":
-  version "0.6.21"
-  resolved "https://registry.yarnpkg.com/@firebase/installations/-/installations-0.6.21.tgz#38c9a5487c7ccc7dd4328736556afad8eebf453e"
-  dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/util" "1.15.0"
-    idb "7.1.1"
-    tslib "^2.1.0"
-
-"@firebase/logger@0.5.0":
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/@firebase/logger/-/logger-0.5.0.tgz#a9e55b1c669a0983dc67127fa4a5964ce8ed5e1b"
-  dependencies:
-    tslib "^2.1.0"
-
-"@firebase/messaging-compat@0.2.25":
+"@firebase/installations-compat@0.2.25":
   version "0.2.25"
-  resolved "https://registry.yarnpkg.com/@firebase/messaging-compat/-/messaging-compat-0.2.25.tgz#1fd6f317d303dfab57ec51409eb41c89080f2dd6"
+  resolved "https://registry.yarnpkg.com/@firebase/installations-compat/-/installations-compat-0.2.25.tgz#b830aac24fea42368ace42b1eb7aea186ae3b567"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/messaging" "0.12.25"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/installations-types" "0.5.5"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/messaging-interop-types@0.2.3":
-  version "0.2.3"
-  resolved "https://registry.yarnpkg.com/@firebase/messaging-interop-types/-/messaging-interop-types-0.2.3.tgz#e647c9cd1beecfe6a6e82018a6eec37555e4da3e"
+"@firebase/installations-types@0.5.5":
+  version "0.5.5"
+  resolved "https://registry.yarnpkg.com/@firebase/installations-types/-/installations-types-0.5.5.tgz#92738c67b72aec95b1216d625f7904907a3c5d91"
 
-"@firebase/messaging@0.12.25":
-  version "0.12.25"
-  resolved "https://registry.yarnpkg.com/@firebase/messaging/-/messaging-0.12.25.tgz#465135006a5d728efaeea1d35790f0e6e20a3e54"
+"@firebase/installations@0.6.25":
+  version "0.6.25"
+  resolved "https://registry.yarnpkg.com/@firebase/installations/-/installations-0.6.25.tgz#e908f7b6f1ad6942ed5e9503475d6659e1e2a81e"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/installations" "0.6.21"
-    "@firebase/messaging-interop-types" "0.2.3"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     idb "7.1.1"
     tslib "^2.1.0"
 
-"@firebase/performance-compat@0.2.24":
-  version "0.2.24"
-  resolved "https://registry.yarnpkg.com/@firebase/performance-compat/-/performance-compat-0.2.24.tgz#1c970640119a8839f7447f624de365f150f21399"
+"@firebase/logger@0.5.2":
+  version "0.5.2"
+  resolved "https://registry.yarnpkg.com/@firebase/logger/-/logger-0.5.2.tgz#27053c3c80897cb134f39242f50e34f5d0b1cbf4"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/performance" "0.7.11"
-    "@firebase/performance-types" "0.2.3"
-    "@firebase/util" "1.15.0"
     tslib "^2.1.0"
 
-"@firebase/performance-types@0.2.3":
-  version "0.2.3"
-  resolved "https://registry.yarnpkg.com/@firebase/performance-types/-/performance-types-0.2.3.tgz#5ce64e90fa20ab5561f8b62a305010cf9fab86fb"
-
-"@firebase/performance@0.7.11":
-  version "0.7.11"
-  resolved "https://registry.yarnpkg.com/@firebase/performance/-/performance-0.7.11.tgz#238a805f78c5411f1d41c4cdba7854ca4115a1b7"
+"@firebase/messaging-compat@0.2.31":
+  version "0.2.31"
+  resolved "https://registry.yarnpkg.com/@firebase/messaging-compat/-/messaging-compat-0.2.31.tgz#999e00fd7dc58ba342919c88740e56f6133bebbb"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/installations" "0.6.21"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/messaging" "0.13.4"
+    "@firebase/util" "1.15.4"
+    tslib "^2.1.0"
+
+"@firebase/messaging-interop-types@0.2.6":
+  version "0.2.6"
+  resolved "https://registry.yarnpkg.com/@firebase/messaging-interop-types/-/messaging-interop-types-0.2.6.tgz#c98f1658467749b8a31e4069bf67b1e7b949c68f"
+
+"@firebase/messaging@0.13.4":
+  version "0.13.4"
+  resolved "https://registry.yarnpkg.com/@firebase/messaging/-/messaging-0.13.4.tgz#2cac02e919ee2a62b430facc3d327d0d7421bae6"
+  dependencies:
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/messaging-interop-types" "0.2.6"
+    "@firebase/util" "1.15.4"
+    idb "7.1.1"
+    tslib "^2.1.0"
+
+"@firebase/performance-compat@0.2.28":
+  version "0.2.28"
+  resolved "https://registry.yarnpkg.com/@firebase/performance-compat/-/performance-compat-0.2.28.tgz#35cd204db760272f422ab676ff860e6320650ad6"
+  dependencies:
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/performance" "0.7.15"
+    "@firebase/performance-types" "0.2.5"
+    "@firebase/util" "1.15.4"
+    tslib "^2.1.0"
+
+"@firebase/performance-types@0.2.5":
+  version "0.2.5"
+  resolved "https://registry.yarnpkg.com/@firebase/performance-types/-/performance-types-0.2.5.tgz#8b43ddc73a072b5c78c14d593cc3351b67c26c5e"
+
+"@firebase/performance@0.7.15":
+  version "0.7.15"
+  resolved "https://registry.yarnpkg.com/@firebase/performance/-/performance-0.7.15.tgz#1ef334c58c21b1ff22d335fb7a360b24a97e91ac"
+  dependencies:
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
     web-vitals "^4.2.4"
 
-"@firebase/remote-config-compat@0.2.23":
-  version "0.2.23"
-  resolved "https://registry.yarnpkg.com/@firebase/remote-config-compat/-/remote-config-compat-0.2.23.tgz#3614d83c1f22c68152793bbbf6965715e1716d07"
+"@firebase/remote-config-compat@0.2.32":
+  version "0.2.32"
+  resolved "https://registry.yarnpkg.com/@firebase/remote-config-compat/-/remote-config-compat-0.2.32.tgz#77ade2878bf5fbf87bb349e841ac66a74870d749"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/logger" "0.5.0"
-    "@firebase/remote-config" "0.8.2"
-    "@firebase/remote-config-types" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/logger" "0.5.2"
+    "@firebase/remote-config" "0.10.1"
+    "@firebase/remote-config-types" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/remote-config-types@0.5.0":
-  version "0.5.0"
-  resolved "https://registry.yarnpkg.com/@firebase/remote-config-types/-/remote-config-types-0.5.0.tgz#f0f503b32edda3384f5252f9900cd9613adbb99c"
+"@firebase/remote-config-types@0.5.2":
+  version "0.5.2"
+  resolved "https://registry.yarnpkg.com/@firebase/remote-config-types/-/remote-config-types-0.5.2.tgz#6c1af391603b0dd1180ca0fc367a6ffbb69ce41e"
 
-"@firebase/remote-config@0.8.2":
-  version "0.8.2"
-  resolved "https://registry.yarnpkg.com/@firebase/remote-config/-/remote-config-0.8.2.tgz#389d2b01d4d877c6cb13bf85692dfda45d61fe6d"
+"@firebase/remote-config@0.10.1":
+  version "0.10.1"
+  resolved "https://registry.yarnpkg.com/@firebase/remote-config/-/remote-config-0.10.1.tgz#ea83f68bb3dccd220c39a5d335a29012faf434d9"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/installations" "0.6.21"
-    "@firebase/logger" "0.5.0"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/installations" "0.6.25"
+    "@firebase/logger" "0.5.2"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/storage-compat@0.4.2":
-  version "0.4.2"
-  resolved "https://registry.yarnpkg.com/@firebase/storage-compat/-/storage-compat-0.4.2.tgz#866e3bfc4533510bc1d6207d10e9ef5748359cf4"
+"@firebase/storage-compat@0.4.7":
+  version "0.4.7"
+  resolved "https://registry.yarnpkg.com/@firebase/storage-compat/-/storage-compat-0.4.7.tgz#8112a8370d219ce9ba779c45c6bf3a3a300ba972"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/storage" "0.14.2"
-    "@firebase/storage-types" "0.8.3"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/storage" "0.14.7"
+    "@firebase/storage-types" "0.8.5"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/storage-types@0.8.3":
-  version "0.8.3"
-  resolved "https://registry.yarnpkg.com/@firebase/storage-types/-/storage-types-0.8.3.tgz#2531ef593a3452fc12c59117195d6485c6632d3d"
+"@firebase/storage-types@0.8.5":
+  version "0.8.5"
+  resolved "https://registry.yarnpkg.com/@firebase/storage-types/-/storage-types-0.8.5.tgz#fcfac15c7ad60e655419891912ce9a649bc4eee5"
 
-"@firebase/storage@0.14.2":
-  version "0.14.2"
-  resolved "https://registry.yarnpkg.com/@firebase/storage/-/storage-0.14.2.tgz#476bad2594ad26487b232620f0a23991d65ab69a"
+"@firebase/storage@0.14.7":
+  version "0.14.7"
+  resolved "https://registry.yarnpkg.com/@firebase/storage/-/storage-0.14.7.tgz#2c425d35ff422396a00a00236dfb629cfb01b28f"
   dependencies:
-    "@firebase/component" "0.7.2"
-    "@firebase/util" "1.15.0"
+    "@firebase/component" "0.7.6"
+    "@firebase/util" "1.15.4"
     tslib "^2.1.0"
 
-"@firebase/util@1.15.0":
-  version "1.15.0"
-  resolved "https://registry.yarnpkg.com/@firebase/util/-/util-1.15.0.tgz#783c1a67dc0690dbe3afca668174c11368843008"
+"@firebase/util@1.15.4":
+  version "1.15.4"
+  resolved "https://registry.yarnpkg.com/@firebase/util/-/util-1.15.4.tgz#0668f23c1991e17cf655b435b3102328464fad91"
   dependencies:
     tslib "^2.1.0"
 
-"@firebase/webchannel-wrapper@1.0.5":
-  version "1.0.5"
-  resolved "https://registry.yarnpkg.com/@firebase/webchannel-wrapper/-/webchannel-wrapper-1.0.5.tgz#39cf5a600450cb42f1f0b507cc385459bf103b27"
+"@firebase/webchannel-wrapper@1.0.7":
+  version "1.0.7"
+  resolved "https://registry.yarnpkg.com/@firebase/webchannel-wrapper/-/webchannel-wrapper-1.0.7.tgz#45a201ad457323f8fda59c17cc4be11c8908cd4a"
 
-"@grpc/grpc-js@~1.9.0":
-  version "1.9.15"
-  resolved "https://registry.yarnpkg.com/@grpc/grpc-js/-/grpc-js-1.9.15.tgz#433d7ac19b1754af690ea650ab72190bd700739b"
+"@grpc/grpc-js@~1.14.7":
+  version "1.14.7"
+  resolved "https://registry.yarnpkg.com/@grpc/grpc-js/-/grpc-js-1.14.7.tgz#e799e26396c8c8c32465f027b3e713f366143bc6"
   dependencies:
-    "@grpc/proto-loader" "^0.7.8"
-    "@types/node" ">=12.12.47"
+    "@grpc/proto-loader" "^0.8.0"
+    "@js-sdsl/ordered-map" "^4.4.2"
 
-"@grpc/proto-loader@^0.7.8":
-  version "0.7.15"
-  resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.7.15.tgz#4cdfbf35a35461fc843abe8b9e2c0770b5095e60"
+"@grpc/proto-loader@^0.8.0":
+  version "0.8.1"
+  resolved "https://registry.yarnpkg.com/@grpc/proto-loader/-/proto-loader-0.8.1.tgz#5a6b290ccbfb1ae2f6775afb74e9898bd8c5d4e8"
   dependencies:
     lodash.camelcase "^4.3.0"
     long "^5.0.0"
-    protobufjs "^7.2.5"
+    protobufjs "^7.5.5"
     yargs "^17.7.2"
 
 "@humanwhocodes/config-array@^0.13.0":
@@ -1742,6 +1766,10 @@
     "@jridgewell/resolve-uri" "^3.1.0"
     "@jridgewell/sourcemap-codec" "^1.4.14"
 
+"@js-sdsl/ordered-map@^4.4.2":
+  version "4.4.2"
+  resolved "https://registry.yarnpkg.com/@js-sdsl/ordered-map/-/ordered-map-4.4.2.tgz#9299f82874bab9e4c7f9c48d865becbfe8d6907c"
+
 "@leichtgewicht/ip-codec@^2.0.1":
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/@leichtgewicht/ip-codec/-/ip-codec-2.0.5.tgz#4fc56c15c580b9adb7dc3c333a134e540b44bfb1"
@@ -1770,6 +1798,159 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
+"@opentelemetry/api-logs@^0.223.0":
+  version "0.223.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/api-logs/-/api-logs-0.223.0.tgz#12819b6542fbde1a394a592214b62990a3ad1615"
+  dependencies:
+    "@opentelemetry/api" "^1.3.0"
+
+"@opentelemetry/api@^1.10.0", "@opentelemetry/api@^1.3.0":
+  version "1.10.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/api/-/api-1.10.0.tgz#31d2e3d36ffc6cdd5ce165251e7fa13bbad0fd8a"
+
+"@opentelemetry/browser-api@^0.1.0":
+  version "0.1.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/browser-api/-/browser-api-0.1.0.tgz#4d4ffead02b28c8a95e52ffe9a20e5b4f4fd9580"
+  dependencies:
+    "@opentelemetry/api-logs" "^0.223.0"
+
+"@opentelemetry/browser-instrumentation@^0.11.0":
+  version "0.11.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/browser-instrumentation/-/browser-instrumentation-0.11.0.tgz#c46b715b59a1a3be036a0f7f3be07f04dd6cae61"
+  dependencies:
+    "@opentelemetry/api-logs" "^0.223.0"
+    "@opentelemetry/browser-api" "^0.1.0"
+    "@opentelemetry/semantic-conventions" "^1.43.0"
+    web-vitals "^6.2.3"
+
+"@opentelemetry/core@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/core/-/core-3.1.1.tgz#2a6dd8fd3748a729fcef611a6617b6714c647318"
+  dependencies:
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/core@3.2.0", "@opentelemetry/core@^3.0.0", "@opentelemetry/core@^3.1.1":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/core/-/core-3.2.0.tgz#3db713eb34c0ffac5fe8d51f57e6498e309aeb4c"
+  dependencies:
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/instrumentation-document-load@^0.70.0":
+  version "0.70.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-document-load/-/instrumentation-document-load-0.70.1.tgz#2d8843cb5c6b605e75c188acf344e96ed30649a2"
+  dependencies:
+    "@opentelemetry/core" "^3.0.0"
+    "@opentelemetry/instrumentation" "^0.301.0"
+    "@opentelemetry/semantic-conventions" "^1.23.0"
+    "@opentelemetry/web-common" "^0.301.0"
+
+"@opentelemetry/instrumentation-fetch@^0.301.2":
+  version "0.301.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-fetch/-/instrumentation-fetch-0.301.2.tgz#e9fc26d1a477a84f05f6fd3e8fd37e32b805a80b"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/instrumentation" "0.301.2"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+    "@opentelemetry/web-common" "0.301.2"
+
+"@opentelemetry/instrumentation-xml-http-request@^0.301.2":
+  version "0.301.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation-xml-http-request/-/instrumentation-xml-http-request-0.301.2.tgz#12f1864aa71370a23086f105130ed4c876d870e6"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/instrumentation" "0.301.2"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+    "@opentelemetry/web-common" "0.301.2"
+
+"@opentelemetry/instrumentation@0.301.2", "@opentelemetry/instrumentation@^0.301.0", "@opentelemetry/instrumentation@^0.301.2":
+  version "0.301.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/instrumentation/-/instrumentation-0.301.2.tgz#b5a357b95674c423540502a74ce8846cd1505d06"
+  dependencies:
+    import-in-the-middle "^3.0.0"
+    require-in-the-middle "^8.0.0"
+
+"@opentelemetry/otlp-exporter-base@^0.301.2":
+  version "0.301.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/otlp-exporter-base/-/otlp-exporter-base-0.301.2.tgz#991c14f4c026352af12f531b3aad27d8a2126b3b"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/otlp-transformer" "0.301.2"
+
+"@opentelemetry/otlp-transformer@0.301.2", "@opentelemetry/otlp-transformer@^0.301.2":
+  version "0.301.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/otlp-transformer/-/otlp-transformer-0.301.2.tgz#5300d1340693ae28a6cf5f5bcc090db6fd6b1939"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/resources" "3.1.1"
+    "@opentelemetry/sdk-logs" "3.1.1"
+    "@opentelemetry/sdk-metrics" "3.1.1"
+    "@opentelemetry/sdk-trace" "3.1.1"
+
+"@opentelemetry/resources@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/resources/-/resources-3.1.1.tgz#132344b20d340089091a40440f35e74e17bd9365"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/resources@3.2.0", "@opentelemetry/resources@^3.1.1":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/resources/-/resources-3.2.0.tgz#b663e2d7498d4ae752fac5207b5276b4b00d513f"
+  dependencies:
+    "@opentelemetry/core" "3.2.0"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/sdk-logs@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-logs/-/sdk-logs-3.1.1.tgz#ebd028f718e73b013710686e23e98c506a91a6bf"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/resources" "3.1.1"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/sdk-logs@^3.1.1":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-logs/-/sdk-logs-3.2.0.tgz#2ac026151cd9aee9a6788c8e86948676848a134b"
+  dependencies:
+    "@opentelemetry/core" "3.2.0"
+    "@opentelemetry/resources" "3.2.0"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/sdk-metrics@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-metrics/-/sdk-metrics-3.1.1.tgz#7e0dbcd2b9c69298370216cf8c14328cf1e032f9"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/resources" "3.1.1"
+
+"@opentelemetry/sdk-trace@3.1.1":
+  version "3.1.1"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-trace/-/sdk-trace-3.1.1.tgz#e68db7281fddb0c81c0ed149d7ad9fdeea58db9f"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/resources" "3.1.1"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/sdk-trace@^3.1.1":
+  version "3.2.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/sdk-trace/-/sdk-trace-3.2.0.tgz#8eedda6f2b21ac7238df9bda6dfb9a42f887cef3"
+  dependencies:
+    "@opentelemetry/core" "3.2.0"
+    "@opentelemetry/resources" "3.2.0"
+    "@opentelemetry/semantic-conventions" "^1.29.0"
+
+"@opentelemetry/semantic-conventions@^1.23.0", "@opentelemetry/semantic-conventions@^1.29.0", "@opentelemetry/semantic-conventions@^1.43.0", "@opentelemetry/semantic-conventions@^1.45.0":
+  version "1.45.0"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/semantic-conventions/-/semantic-conventions-1.45.0.tgz#9c246898ce8d92e511f79c1d83bbc57476087bc4"
+
+"@opentelemetry/web-common@0.301.2", "@opentelemetry/web-common@^0.301.0":
+  version "0.301.2"
+  resolved "https://registry.yarnpkg.com/@opentelemetry/web-common/-/web-common-0.301.2.tgz#867dbf4cb9c2700b686d2db5b499379c1d85198f"
+  dependencies:
+    "@opentelemetry/core" "3.1.1"
+    "@opentelemetry/sdk-logs" "3.1.1"
+    "@opentelemetry/sdk-trace" "3.1.1"
+
 "@pmmmwh/react-refresh-webpack-plugin@^0.5.3":
   version "0.5.17"
   resolved "https://registry.yarnpkg.com/@pmmmwh/react-refresh-webpack-plugin/-/react-refresh-webpack-plugin-0.5.17.tgz#8c2f34ca8651df74895422046e11ce5a120e7930"
@@ -1794,24 +1975,19 @@
   version "2.0.5"
   resolved "https://registry.yarnpkg.com/@protobufjs/codegen/-/codegen-2.0.5.tgz#d9315ad7cf3f30aac70bda3c068443dc6f143659"
 
-"@protobufjs/eventemitter@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@protobufjs/eventemitter/-/eventemitter-1.1.0.tgz#355cbc98bafad5978f9ed095f397621f1d066b70"
+"@protobufjs/eventemitter@^1.1.1":
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/@protobufjs/eventemitter/-/eventemitter-1.1.1.tgz#d512cb26c0ae026091ee2c1167f1be6faf5c842a"
 
-"@protobufjs/fetch@^1.1.0":
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/@protobufjs/fetch/-/fetch-1.1.0.tgz#ba99fb598614af65700c1619ff06d454b0d84c45"
+"@protobufjs/fetch@^1.1.1":
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/@protobufjs/fetch/-/fetch-1.1.1.tgz#4d6fc00c8fb64016a5c81b469d549046350f1065"
   dependencies:
     "@protobufjs/aspromise" "^1.1.1"
-    "@protobufjs/inquire" "^1.1.0"
 
 "@protobufjs/float@^1.0.2":
   version "1.0.2"
   resolved "https://registry.yarnpkg.com/@protobufjs/float/-/float-1.0.2.tgz#5e9e1abdcb73fc0a7cb8b291df78c8cbd97b87d1"
-
-"@protobufjs/inquire@^1.1.0", "@protobufjs/inquire@^1.1.1":
-  version "1.1.1"
-  resolved "https://registry.yarnpkg.com/@protobufjs/inquire/-/inquire-1.1.1.tgz#6cb936f4ac50965230af1e9d0bbfd57ea3675aa4"
 
 "@protobufjs/path@^1.1.2":
   version "1.1.2"
@@ -2156,7 +2332,7 @@
   dependencies:
     undici-types "~8.9.0"
 
-"@types/node@>=12.12.47", "@types/node@>=13.7.0":
+"@types/node@>=13.7.0":
   version "25.6.0"
   resolved "https://registry.yarnpkg.com/@types/node/-/node-25.6.0.tgz#4e09bad9b469871f2d0f68140198cbd714f4edca"
   dependencies:
@@ -3141,6 +3317,10 @@ cjs-module-lexer@^1.0.0:
   version "1.4.3"
   resolved "https://registry.yarnpkg.com/cjs-module-lexer/-/cjs-module-lexer-1.4.3.tgz#0f79731eb8cfe1ec72acd4066efac9d61991b00d"
 
+cjs-module-lexer@^2.2.0:
+  version "2.3.0"
+  resolved "https://registry.yarnpkg.com/cjs-module-lexer/-/cjs-module-lexer-2.3.0.tgz#4eb71c63d5f70f0b1d8a39a595c134a6692493f2"
+
 classnames@^2.2.6:
   version "2.2.6"
   resolved "https://registry.yarnpkg.com/classnames/-/classnames-2.2.6.tgz#43935bffdd291f326dad0a205309b38d00f650ce"
@@ -3561,7 +3741,7 @@ debug@2.6.9, debug@^2.6.0:
   dependencies:
     ms "2.0.0"
 
-debug@4, debug@^4.1.0, debug@^4.1.1, debug@^4.3.1, debug@^4.3.2, debug@^4.3.4, debug@^4.4.3:
+debug@4, debug@^4.1.0, debug@^4.1.1, debug@^4.3.1, debug@^4.3.2, debug@^4.3.4, debug@^4.3.5, debug@^4.4.3:
   version "4.4.3"
   resolved "https://registry.yarnpkg.com/debug/-/debug-4.4.3.tgz#c6ae432d9bd9662582fce08709b038c58e9e3d6a"
   dependencies:
@@ -3946,6 +4126,10 @@ es-iterator-helpers@^1.2.1:
     internal-slot "^1.1.0"
     iterator.prototype "^1.1.5"
     math-intrinsics "^1.1.0"
+
+es-module-lexer@^3.0.4:
+  version "3.0.6"
+  resolved "https://registry.yarnpkg.com/es-module-lexer/-/es-module-lexer-3.0.6.tgz#588c80eefe80a20c3279fe70f8ca8e957289155c"
 
 es-object-atoms@^1.0.0, es-object-atoms@^1.1.1, es-object-atoms@^1.1.2:
   version "1.1.2"
@@ -4451,38 +4635,39 @@ find-up@^5.0.0:
     locate-path "^6.0.0"
     path-exists "^4.0.0"
 
-firebase@^12.12.1:
-  version "12.12.1"
-  resolved "https://registry.yarnpkg.com/firebase/-/firebase-12.12.1.tgz#4c5145ce819509b1e547d27aef584ab719809d29"
+firebase@^13.5.1:
+  version "13.5.1"
+  resolved "https://registry.yarnpkg.com/firebase/-/firebase-13.5.1.tgz#afc6cf65ed6c488c9bfc9305a7da8eb26eda760f"
   dependencies:
-    "@firebase/ai" "2.11.1"
-    "@firebase/analytics" "0.10.21"
-    "@firebase/analytics-compat" "0.2.27"
-    "@firebase/app" "0.14.11"
-    "@firebase/app-check" "0.11.2"
-    "@firebase/app-check-compat" "0.4.2"
-    "@firebase/app-compat" "0.5.11"
-    "@firebase/app-types" "0.9.4"
-    "@firebase/auth" "1.13.0"
-    "@firebase/auth-compat" "0.6.5"
-    "@firebase/data-connect" "0.6.0"
-    "@firebase/database" "1.1.2"
-    "@firebase/database-compat" "2.1.3"
-    "@firebase/firestore" "4.14.0"
-    "@firebase/firestore-compat" "0.4.8"
-    "@firebase/functions" "0.13.3"
-    "@firebase/functions-compat" "0.4.3"
-    "@firebase/installations" "0.6.21"
-    "@firebase/installations-compat" "0.2.21"
-    "@firebase/messaging" "0.12.25"
-    "@firebase/messaging-compat" "0.2.25"
-    "@firebase/performance" "0.7.11"
-    "@firebase/performance-compat" "0.2.24"
-    "@firebase/remote-config" "0.8.2"
-    "@firebase/remote-config-compat" "0.2.23"
-    "@firebase/storage" "0.14.2"
-    "@firebase/storage-compat" "0.4.2"
-    "@firebase/util" "1.15.0"
+    "@firebase/ai" "3.2.0"
+    "@firebase/analytics" "0.10.27"
+    "@firebase/analytics-compat" "0.2.33"
+    "@firebase/app" "0.16.8"
+    "@firebase/app-check" "0.14.0"
+    "@firebase/app-check-compat" "0.5.0"
+    "@firebase/app-compat" "0.5.24"
+    "@firebase/app-types" "0.9.6"
+    "@firebase/auth" "1.13.13"
+    "@firebase/auth-compat" "0.6.18"
+    "@firebase/crashlytics" "0.2.1"
+    "@firebase/data-connect" "0.7.5"
+    "@firebase/database" "1.1.8"
+    "@firebase/database-compat" "2.1.10"
+    "@firebase/firestore" "4.21.0"
+    "@firebase/firestore-compat" "0.4.19"
+    "@firebase/functions" "0.15.0"
+    "@firebase/functions-compat" "0.5.1"
+    "@firebase/installations" "0.6.25"
+    "@firebase/installations-compat" "0.2.25"
+    "@firebase/messaging" "0.13.4"
+    "@firebase/messaging-compat" "0.2.31"
+    "@firebase/performance" "0.7.15"
+    "@firebase/performance-compat" "0.2.28"
+    "@firebase/remote-config" "0.10.1"
+    "@firebase/remote-config-compat" "0.2.32"
+    "@firebase/storage" "0.14.7"
+    "@firebase/storage-compat" "0.4.7"
+    "@firebase/util" "1.15.4"
 
 flat-cache@^3.0.4:
   version "3.2.0"
@@ -4987,6 +5172,14 @@ import-fresh@^3.1.0, import-fresh@^3.2.1:
   dependencies:
     parent-module "^1.0.0"
     resolve-from "^4.0.0"
+
+import-in-the-middle@^3.0.0:
+  version "3.7.2"
+  resolved "https://registry.yarnpkg.com/import-in-the-middle/-/import-in-the-middle-3.7.2.tgz#147508c06f48eebb5481c07fa6c064537356528e"
+  dependencies:
+    cjs-module-lexer "^2.2.0"
+    es-module-lexer "^3.0.4"
+    module-details-from-path "^1.0.4"
 
 import-local@^3.0.2:
   version "3.2.0"
@@ -6041,7 +6234,7 @@ lodash@^4.17.20, lodash@^4.17.21, lodash@^4.7.0:
   version "4.18.1"
   resolved "https://registry.yarnpkg.com/lodash/-/lodash-4.18.1.tgz#ff2b66c1f6326d59513de2407bf881439812771c"
 
-long@^5.0.0:
+long@^5.0.0, long@^5.3.2:
   version "5.3.2"
   resolved "https://registry.yarnpkg.com/long/-/long-5.3.2.tgz#1d84463095999262d7d7b7f8bfd4a8cc55167f83"
 
@@ -6230,6 +6423,10 @@ mkdirp@~0.5.1:
   resolved "https://registry.yarnpkg.com/mkdirp/-/mkdirp-0.5.1.tgz#30057438eac6cf7f8c4767f38648d6697d75c903"
   dependencies:
     minimist "0.0.8"
+
+module-details-from-path@^1.0.3, module-details-from-path@^1.0.4:
+  version "1.0.4"
+  resolved "https://registry.yarnpkg.com/module-details-from-path/-/module-details-from-path-1.0.4.tgz#b662fdcd93f6c83d3f25289da0ce81c8d9685b94"
 
 moment@^2.22.2:
   version "2.24.0"
@@ -7176,22 +7373,21 @@ prop-types@^15.8.1:
     object-assign "^4.1.1"
     react-is "^16.13.1"
 
-protobufjs@^7.2.5:
-  version "7.5.6"
-  resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.5.6.tgz#11af832ebc4b4326f658a5b1308e6141eb57edfd"
+protobufjs@^7.5.5:
+  version "7.6.6"
+  resolved "https://registry.yarnpkg.com/protobufjs/-/protobufjs-7.6.6.tgz#7a3923e8e32b0ee2ff689f8eed6e455c090ac67e"
   dependencies:
     "@protobufjs/aspromise" "^1.1.2"
     "@protobufjs/base64" "^1.1.2"
     "@protobufjs/codegen" "^2.0.5"
-    "@protobufjs/eventemitter" "^1.1.0"
-    "@protobufjs/fetch" "^1.1.0"
+    "@protobufjs/eventemitter" "^1.1.1"
+    "@protobufjs/fetch" "^1.1.1"
     "@protobufjs/float" "^1.0.2"
-    "@protobufjs/inquire" "^1.1.1"
     "@protobufjs/path" "^1.1.2"
     "@protobufjs/pool" "^1.1.0"
     "@protobufjs/utf8" "^1.1.1"
     "@types/node" ">=13.7.0"
-    long "^5.0.0"
+    long "^5.3.2"
 
 proxy-addr@~2.0.7:
   version "2.0.8"
@@ -7261,6 +7457,10 @@ raw-body@~2.5.3:
     http-errors "~2.0.1"
     iconv-lite "~0.4.24"
     unpipe "~1.0.0"
+
+re2js@^2.8.3:
+  version "2.13.1"
+  resolved "https://registry.yarnpkg.com/re2js/-/re2js-2.13.1.tgz#67c3600d3ce8fcb8a05897d8d09bd515bd3f9e84"
 
 react-app-polyfill@^3.0.0:
   version "3.0.0"
@@ -7595,6 +7795,13 @@ require-directory@^2.1.1:
 require-from-string@^2.0.2:
   version "2.0.2"
   resolved "https://registry.yarnpkg.com/require-from-string/-/require-from-string-2.0.2.tgz#89a7fdd938261267318eafe14f9c32e598c36909"
+
+require-in-the-middle@^8.0.0:
+  version "8.0.1"
+  resolved "https://registry.yarnpkg.com/require-in-the-middle/-/require-in-the-middle-8.0.1.tgz#dbde2587f669398626d56b20c868ab87bf01cce4"
+  dependencies:
+    debug "^4.3.5"
+    module-details-from-path "^1.0.3"
 
 requires-port@^1.0.0:
   version "1.0.0"
@@ -8762,6 +8969,10 @@ wbuf@^1.1.0, wbuf@^1.7.3:
 web-vitals@^4.2.4:
   version "4.2.4"
   resolved "https://registry.yarnpkg.com/web-vitals/-/web-vitals-4.2.4.tgz#1d20bc8590a37769bd0902b289550936069184b7"
+
+web-vitals@^6.2.3:
+  version "6.2.3"
+  resolved "https://registry.yarnpkg.com/web-vitals/-/web-vitals-6.2.3.tgz#8581188b2a46875d04b9536ab06b352e3a0468b8"
 
 webidl-conversions@^5.0.0:
   version "5.0.0"
